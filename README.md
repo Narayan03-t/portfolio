@@ -1,80 +1,82 @@
-# 🚀 Personal Portfolio – Arun Chaudhary
+# 🚀 Tek Narayan Yadav
 
-[![Live Demo](https://img.shields.io/badge/Live-Demo-brightgreen?style=for-the-badge&logo=vercel&logoColor=white)](https://portfolioarun-dusky.vercel.app)
+<h3 align="center">Full Stack Developer | MERN Stack | Problem Solver</h3>
 
-[![Portfolio Banner](assets/banner.png)](https://portfolioarun-dusky.vercel.app)
-
-
-
-## 📖 Overview
-Welcome to my personal portfolio repository! This responsive, high-performance website showcases my journey as a **Computer Science Engineer**, highlighting my expertise in **Full-Stack Development**, **Artificial Intelligence**, and **Machine Learning**.
-
-Designed with a **premium, dark-themed aesthetic**, this portfolio features glassmorphism effects, smooth animations, and a user-friendly layout to provide an immersive experience for recruiters and visitors.
+<p align="center">
+  <a href="https://narayan03-t.github.io/portfolio/">
+    <img src="https://img.shields.io/badge/🌐 Live Portfolio-brightgreen?style=for-the-badge">
+  </a>
+  <a href="https://github.com/Narayan03-t">
+    <img src="https://img.shields.io/github/followers/Narayan03-t?style=for-the-badge">
+  </a>
+  <a href="mailto:guddu20768@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact-red?style=for-the-badge">
+  </a>
+</p>
 
 ---
 
-## ✨ Key Features
-- **🎨 Premium UI/UX**: Dark mode with "Mesh Gradient" backgrounds and Glassmorphism styling.
-- **📱 Fully Responsive**: Optimized for all devices (Mobile, Tablet, Desktop) using Bootstrap 5.
-- **✨ Interactive Elements**:
-  - **Typing Effect** in the Hero section.
-  - **Scroll Animations** powered by AOS (Animate On Scroll).
-  - **Hover Effects** on skill chips and project cards.
-- **📂 Structured Code**: Clean seperation of concerns (HTML, CSS, JS).
-- **🛠️ Dynamic Content**: automated year updates in the footer.
+## 🧑‍💻 About Me
+- 🎓 B.Tech CSE @ Lovely Professional University (2023–2027)  
+- 💻 Full Stack Developer (MERN Stack)  
+- 🧠 Strong in Data Structures & Algorithms    
+- 🚀 Passionate about building scalable web applications  
+
+---
+
+## 🌐 Portfolio Preview
+[![Portfolio Banner](assets/banner.png)](https://narayan03-t.github.io/portfolio/)
 
 ---
 
 ## 🛠️ Tech Stack
-- **Frontend**: HTML5, CSS3, JavaScript (ES6+)
-- **Styling**: Bootstrap 5, Custom CSS Variables, Glassmorphism
-- **Animations**: AOS.js, Typed.js, FontAwesome Icons
-- **Version Control**: Git & GitHub
+
+### 💻 Languages
+![C++](https://img.shields.io/badge/C++-blue?style=for-the-badge&logo=cplusplus)
+![JavaScript](https://img.shields.io/badge/JavaScript-yellow?style=for-the-badge&logo=javascript)
+![Python](https://img.shields.io/badge/Python-blue?style=for-the-badge&logo=python)
+![SQL](https://img.shields.io/badge/SQL-lightgrey?style=for-the-badge&logo=mysql)
+
+### 🎨 Frontend
+![HTML](https://img.shields.io/badge/HTML-orange?style=for-the-badge&logo=html5)
+![CSS](https://img.shields.io/badge/CSS-blue?style=for-the-badge&logo=css3)
+![React](https://img.shields.io/badge/React-black?style=for-the-badge&logo=react)
+![Tailwind](https://img.shields.io/badge/Tailwind-blue?style=for-the-badge&logo=tailwindcss)
+
+### ⚙️ Backend & Tools
+![Node.js](https://img.shields.io/badge/Node.js-green?style=for-the-badge&logo=node.js)
+![Express](https://img.shields.io/badge/Express-black?style=for-the-badge&logo=express)
+![MongoDB](https://img.shields.io/badge/MongoDB-green?style=for-the-badge&logo=mongodb)
+![Git](https://img.shields.io/badge/Git-orange?style=for-the-badge&logo=git)
+![Docker](https://img.shields.io/badge/Docker-blue?style=for-the-badge&logo=docker)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-blue?style=for-the-badge&logo=kubernetes)
 
 ---
 
-## 📂 Project Structure
-```bash
-Portfolio/
-├── index.html       # Main HTML structure
-├── style.css        # Premium custom styles & glassmorphism
-├── script.js        # Logic for animations & interactivity
-├── .gitignore       # Git exclusion rules
-├── README.md        # Project documentation
-└── assets/          # Images and static assets
-```
+## 📊 GitHub Stats
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Narayan03-t&show_icons=true&theme=tokyonight" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Narayan03-t&theme=tokyonight" />
+</p>
 
 ---
 
-## 🚀 Getting Started
-
-### Prerequisites
-You only need a modern web browser (Chrome, Firefox, Edge, etc.) to view this project.
-
-### Installation
-1. **Clone the repository**:
-   ```bash
-   git clone https://github.com/arunchary45/Portfolio.git
-   ```
-2. **Navigate to the project directory**:
-   ```bash
-   cd Portfolio
-   ```
-3. **Open `index.html`**:
-   - Double-click `index.html` to open it in your browser.
-   - OR use an extension like **Live Server** in VS Code for a better experience.
+## 🏆 Achievements
+- 💡 Patent Filed (2025) – Assistive Navigation System  
+- 🔥 146-Day LeetCode Streak  
+- 🏆 Ranked in TCS CodeVita Season 11  
 
 ---
 
-## 📬 Get In Touch
-I'm always open to new opportunities and collaborations!
-
-- **Email**: [arunchaudhary9054@gmail.com](mailto:arunchaudhary9054@gmail.com)
-- **LinkedIn**: [Arun Chaudhary](https://www.linkedin.com/in/arunchary45/)
-- **GitHub**: [arunchary45](https://github.com/arunchary45)
+## 📬 Connect With Me
+<p align="center">
+  <a href="https://www.linkedin.com/in/tek-narayan/"><img src="https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin"></a>
+  <a href="https://github.com/Narayan03-t"><img src="https://img.shields.io/badge/GitHub-black?style=for-the-badge&logo=github"></a>
+  <a href="mailto:guddu20768@gmail.com"><img src="https://img.shields.io/badge/Email-red?style=for-the-badge&logo=gmail"></a>
+</p>
 
 ---
 
 ## 📜 License
-© 2026 **Arun Chaudhary**. All rights reserved.
-Design inspired by modern web aesthetics.
+© 2026 Tek Narayan Yadav. All rights reserved.
