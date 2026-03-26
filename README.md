@@ -19,7 +19,12 @@
 ## 🧑‍💻 About Me
 - 🎓 B.Tech CSE @ Lovely Professional University (2023–2027)  
 - 💻 Full Stack Developer (MERN Stack)  
+<<<<<<< HEAD
 - 🧠 Strong in Data Structures & Algorithms    
+=======
+- 🧠 Strong in Data Structures & Algorithms  
+- 🔥 146 Days LeetCode Streak  
+>>>>>>> 0cdc1c32127e8bfa77d9e02e33f52867e74118b7
 - 🚀 Passionate about building scalable web applications  
 
 ---
