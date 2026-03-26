@@ -1,80 +1,62 @@
-# 🚀 Personal Portfolio – Arun Chaudhary
+# 🚀 Personal Portfolio – Tek Narayan Yadav
 
-[![Live Demo](https://img.shields.io/badge/Live-Demo-brightgreen?style=for-the-badge&logo=vercel&logoColor=white)](https://portfolioarun-dusky.vercel.app)
+[![Live Demo](https://img.shields.io/badge/Live-Demo-brightgreen?style=for-the-badge&logo=github&logoColor=white)](#)
 
-[![Portfolio Banner](assets/banner.png)](https://portfolioarun-dusky.vercel.app)
+[![Portfolio Banner](assets/banner.png)](#)
 
-
+---
 
 ## 📖 Overview
-Welcome to my personal portfolio repository! This responsive, high-performance website showcases my journey as a **Computer Science Engineer**, highlighting my expertise in **Full-Stack Development**, **Artificial Intelligence**, and **Machine Learning**.
+Welcome to my personal portfolio repository! This responsive, high-performance website showcases my journey as a **Computer Science Engineer**, highlighting my expertise in **Full-Stack Development** and strong fundamentals in **Data Structures & Algorithms**.
 
 Designed with a **premium, dark-themed aesthetic**, this portfolio features glassmorphism effects, smooth animations, and a user-friendly layout to provide an immersive experience for recruiters and visitors.
 
 ---
 
 ## ✨ Key Features
-- **🎨 Premium UI/UX**: Dark mode with "Mesh Gradient" backgrounds and Glassmorphism styling.
-- **📱 Fully Responsive**: Optimized for all devices (Mobile, Tablet, Desktop) using Bootstrap 5.
-- **✨ Interactive Elements**:
-  - **Typing Effect** in the Hero section.
-  - **Scroll Animations** powered by AOS (Animate On Scroll).
-  - **Hover Effects** on skill chips and project cards.
-- **📂 Structured Code**: Clean seperation of concerns (HTML, CSS, JS).
-- **🛠️ Dynamic Content**: automated year updates in the footer.
+- 🎨 Premium UI/UX with dark theme & glassmorphism  
+- 📱 Fully responsive (Mobile, Tablet, Desktop)  
+- ✨ Interactive animations (AOS, typing effect)  
+- 📂 Clean code structure (HTML, CSS, JS separation)  
+- 🛠️ Dynamic features (theme toggle, auto year update)  
 
 ---
 
 ## 🛠️ Tech Stack
-- **Frontend**: HTML5, CSS3, JavaScript (ES6+)
-- **Styling**: Bootstrap 5, Custom CSS Variables, Glassmorphism
-- **Animations**: AOS.js, Typed.js, FontAwesome Icons
-- **Version Control**: Git & GitHub
+- **Frontend**: HTML5, CSS3, JavaScript  
+- **Frameworks**: Bootstrap 5  
+- **Animations**: AOS.js, Typed.js  
+- **Tools**: Git, GitHub  
 
 ---
 
 ## 📂 Project Structure
 ```bash
 Portfolio/
-├── index.html       # Main HTML structure
-├── style.css        # Premium custom styles & glassmorphism
-├── script.js        # Logic for animations & interactivity
-├── .gitignore       # Git exclusion rules
-├── README.md        # Project documentation
-└── assets/          # Images and static assets
-```
+├── index.html
+├── style.css
+├── script.js
+├── README.md
+└── assets/
 
----
 
-## 🚀 Getting Started
+🚀 Getting Started
+Prerequisites
 
-### Prerequisites
-You only need a modern web browser (Chrome, Firefox, Edge, etc.) to view this project.
+You only need a modern web browser.
 
-### Installation
-1. **Clone the repository**:
-   ```bash
-   git clone https://github.com/arunchary45/Portfolio.git
-   ```
-2. **Navigate to the project directory**:
-   ```bash
-   cd Portfolio
-   ```
-3. **Open `index.html`**:
-   - Double-click `index.html` to open it in your browser.
-   - OR use an extension like **Live Server** in VS Code for a better experience.
+Installation
+git clone https://github.com/YOUR_USERNAME/portfolio.git
+cd portfolio
 
----
+Open index.html in your browser.
 
-## 📬 Get In Touch
-I'm always open to new opportunities and collaborations!
 
-- **Email**: [arunchaudhary9054@gmail.com](mailto:arunchaudhary9054@gmail.com)
-- **LinkedIn**: [Arun Chaudhary](https://www.linkedin.com/in/arunchary45/)
-- **GitHub**: [arunchary45](https://github.com/arunchary45)
 
----
+📬 Contact
+📧 Email: guddu20768@gmail.com
+🔗 LinkedIn: https://www.linkedin.com/in/tek-narayan/
+💻 GitHub: https://github.com/Narayan03-t
+📜 License
 
-## 📜 License
-© 2026 **Arun Chaudhary**. All rights reserved.
-Design inspired by modern web aesthetics.
+© 2026 Tek Narayan Yadav. All rights reserved.
