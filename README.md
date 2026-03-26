@@ -1,62 +1,83 @@
-# 🚀 Personal Portfolio – Tek Narayan Yadav
+# 🚀 Tek Narayan Yadav
 
-[![Live Demo](https://img.shields.io/badge/Live-Demo-brightgreen?style=for-the-badge&logo=github&logoColor=white)](#)
+<h3 align="center">Full Stack Developer | MERN Stack | Problem Solver</h3>
 
-[![Portfolio Banner](assets/banner.png)](#)
+<p align="center">
+  <a href="https://narayan03-t.github.io/portfolio/">
+    <img src="https://img.shields.io/badge/🌐 Live Portfolio-brightgreen?style=for-the-badge">
+  </a>
+  <a href="https://github.com/Narayan03-t">
+    <img src="https://img.shields.io/github/followers/Narayan03-t?style=for-the-badge">
+  </a>
+  <a href="mailto:guddu20768@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact-red?style=for-the-badge">
+  </a>
+</p>
 
 ---
 
-## 📖 Overview
-Welcome to my personal portfolio repository! This responsive, high-performance website showcases my journey as a **Computer Science Engineer**, highlighting my expertise in **Full-Stack Development** and strong fundamentals in **Data Structures & Algorithms**.
-
-Designed with a **premium, dark-themed aesthetic**, this portfolio features glassmorphism effects, smooth animations, and a user-friendly layout to provide an immersive experience for recruiters and visitors.
+## 🧑‍💻 About Me
+- 🎓 B.Tech CSE @ Lovely Professional University (2023–2027)  
+- 💻 Full Stack Developer (MERN Stack)  
+- 🧠 Strong in Data Structures & Algorithms  
+- 🔥 146 Days LeetCode Streak  
+- 🚀 Passionate about building scalable web applications  
 
 ---
 
-## ✨ Key Features
-- 🎨 Premium UI/UX with dark theme & glassmorphism  
-- 📱 Fully responsive (Mobile, Tablet, Desktop)  
-- ✨ Interactive animations (AOS, typing effect)  
-- 📂 Clean code structure (HTML, CSS, JS separation)  
-- 🛠️ Dynamic features (theme toggle, auto year update)  
+## 🌐 Portfolio Preview
+[![Portfolio Banner](assets/banner.png)](https://narayan03-t.github.io/portfolio/)
 
 ---
 
 ## 🛠️ Tech Stack
-- **Frontend**: HTML5, CSS3, JavaScript  
-- **Frameworks**: Bootstrap 5  
-- **Animations**: AOS.js, Typed.js  
-- **Tools**: Git, GitHub  
+
+### 💻 Languages
+![C++](https://img.shields.io/badge/C++-blue?style=for-the-badge&logo=cplusplus)
+![JavaScript](https://img.shields.io/badge/JavaScript-yellow?style=for-the-badge&logo=javascript)
+![Python](https://img.shields.io/badge/Python-blue?style=for-the-badge&logo=python)
+![SQL](https://img.shields.io/badge/SQL-lightgrey?style=for-the-badge&logo=mysql)
+
+### 🎨 Frontend
+![HTML](https://img.shields.io/badge/HTML-orange?style=for-the-badge&logo=html5)
+![CSS](https://img.shields.io/badge/CSS-blue?style=for-the-badge&logo=css3)
+![React](https://img.shields.io/badge/React-black?style=for-the-badge&logo=react)
+![Tailwind](https://img.shields.io/badge/Tailwind-blue?style=for-the-badge&logo=tailwindcss)
+
+### ⚙️ Backend & Tools
+![Node.js](https://img.shields.io/badge/Node.js-green?style=for-the-badge&logo=node.js)
+![Express](https://img.shields.io/badge/Express-black?style=for-the-badge&logo=express)
+![MongoDB](https://img.shields.io/badge/MongoDB-green?style=for-the-badge&logo=mongodb)
+![Git](https://img.shields.io/badge/Git-orange?style=for-the-badge&logo=git)
+![Docker](https://img.shields.io/badge/Docker-blue?style=for-the-badge&logo=docker)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-blue?style=for-the-badge&logo=kubernetes)
 
 ---
 
-## 📂 Project Structure
-```bash
-Portfolio/
-├── index.html
-├── style.css
-├── script.js
-├── README.md
-└── assets/
+## 📊 GitHub Stats
 
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Narayan03-t&show_icons=true&theme=tokyonight" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Narayan03-t&theme=tokyonight" />
+</p>
 
-🚀 Getting Started
-Prerequisites
+---
 
-You only need a modern web browser.
+## 🏆 Achievements
+- 💡 Patent Filed (2025) – Assistive Navigation System  
+- 🔥 146-Day LeetCode Streak  
+- 🏆 Ranked in TCS CodeVita Season 11  
 
-Installation
-git clone https://github.com/YOUR_USERNAME/portfolio.git
-cd portfolio
+---
 
-Open index.html in your browser.
+## 📬 Connect With Me
+<p align="center">
+  <a href="https://www.linkedin.com/in/tek-narayan/"><img src="https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin"></a>
+  <a href="https://github.com/Narayan03-t"><img src="https://img.shields.io/badge/GitHub-black?style=for-the-badge&logo=github"></a>
+  <a href="mailto:guddu20768@gmail.com"><img src="https://img.shields.io/badge/Email-red?style=for-the-badge&logo=gmail"></a>
+</p>
 
+---
 
-
-📬 Contact
-📧 Email: guddu20768@gmail.com
-🔗 LinkedIn: https://www.linkedin.com/in/tek-narayan/
-💻 GitHub: https://github.com/Narayan03-t
-📜 License
-
+## 📜 License
 © 2026 Tek Narayan Yadav. All rights reserved.
